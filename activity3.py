@@ -16,7 +16,6 @@ class Villan:
     def get_power(self):
         return self.__power
 
-
 class Warrior(Hero):
     def show_details(self):
         print(f"Warrior name: {self.name}")
@@ -37,7 +36,7 @@ villan_power = input("Enter the villan's power: ")
 hero = Warrior(hero_name, hero_power)
 villan = Monster(villan_name, villan_power)
 
-print("\nCharacter details:")
+print("Character details:")
 hero.show_details()
 villan.show_details()
 
